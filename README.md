@@ -4,10 +4,10 @@
      stats.svg and contrib-heatmap.svg are refreshed daily by .github/workflows/update-profile-art.yml -->
 
 <div align="center">
-  <img src="https://komarev.com/ghpvc/?username=Subhajit7710&label=Profile%20Views&color=1f9d50&style=flat" alt="Profile views" />
-  <a href="https://github.com/Subhajit7710?tab=followers"><img src="https://img.shields.io/github/followers/Subhajit7710?label=Followers&style=flat&logo=github&color=1f9d50" alt="GitHub followers" /></a>
-  <img src="https://img.shields.io/badge/STATUS-ONLINE-1f9d50?style=flat&labelColor=555555" alt="Status: online" />
-  <img src="https://img.shields.io/badge/MINDSET-ALWAYS%20LEARNING-1f9d50?style=flat&labelColor=555555" alt="Mindset: always learning" />
+  <img src="https://komarev.com/ghpvc/?username=Subhajit7710&label=Profile%20Views&color=c01f30&style=flat" alt="Profile views" />
+  <a href="https://github.com/Subhajit7710?tab=followers"><img src="https://img.shields.io/github/followers/Subhajit7710?label=Followers&style=flat&logo=github&color=c01f30" alt="GitHub followers" /></a>
+  <img src="https://img.shields.io/badge/STATUS-ONLINE-c01f30?style=flat&labelColor=555555" alt="Status: online" />
+  <img src="https://img.shields.io/badge/MINDSET-ALWAYS%20LEARNING-c01f30?style=flat&labelColor=555555" alt="Mindset: always learning" />
 </div>
 
 <br />
@@ -198,7 +198,7 @@ I design and ship full-stack systems end to end, from microservices and event-dr
 </td>
 <td align="center" width="33%" valign="top">
 <h4>Team Lead, Technical Problem Solving</h4>
-<img src="https://img.shields.io/badge/LEADERSHIP-TEAM%20OF%204-1f9d50?style=flat-square" alt="Leadership: team of 4" />
+<img src="https://img.shields.io/badge/LEADERSHIP-TEAM%20OF%204-c01f30?style=flat-square" alt="Leadership: team of 4" />
 <p>Led a 4-member team, coordinating strategy and task split.</p>
 </td>
 </tr>
