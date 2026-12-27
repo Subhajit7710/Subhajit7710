@@ -13,8 +13,8 @@
 <br />
 
 <div align="center">
-  <img src="./assets/hero.svg" width="100%" alt="Subhajit Mahapatra, Developer" />
-  <img src="./assets/expertise.svg" width="100%" alt="Software development: frontend, backend, databases, system design, AI and DevOps" />
+  <img src="./assets/hero.svg?v=2" width="100%" alt="Subhajit Mahapatra, Developer" />
+  <img src="./assets/expertise.svg?v=2" width="100%" alt="Software development: frontend, backend, databases, system design, AI and DevOps" />
 </div>
 
 ---
@@ -33,7 +33,7 @@ I design and ship full-stack systems end to end, from microservices and event-dr
 <div align="center">
 <table>
 <tr>
-<td valign="top"><img src="./info-card.svg" width="420" alt="Terminal card with role, education, stack and projects" /></td>
+<td valign="top"><img src="./info-card.svg?v=2" width="420" alt="Terminal card with role, education, stack and projects" /></td>
 </tr>
 </table>
 </div>
@@ -171,13 +171,13 @@ I design and ship full-stack systems end to end, from microservices and event-dr
 ## 📊 GitHub Stats
 
 <div align="center">
-  <img src="./assets/stats.svg" width="100%" alt="GitHub contribution stats, refreshed daily" />
+  <img src="./assets/stats.svg?v=2" width="100%" alt="GitHub contribution stats, refreshed daily" />
 </div>
 
 ## 💻 Spent My Time
 
 <div align="center">
-  <img src="./contrib-heatmap.svg" width="100%" alt="GitHub contribution graph, refreshed daily" />
+  <img src="./contrib-heatmap.svg?v=2" width="100%" alt="GitHub contribution graph, refreshed daily" />
 </div>
 
 ---
@@ -212,7 +212,7 @@ I design and ship full-stack systems end to end, from microservices and event-dr
 
 If you find a project useful, consider giving it a ⭐
 
-<img src="./assets/footer.svg" width="100%" alt="" />
+<img src="./assets/footer.svg?v=2" width="100%" alt="" />
 
 </div>
 
