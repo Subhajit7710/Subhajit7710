@@ -95,17 +95,13 @@ def hero():
         img = base64.b64encode(f.read()).decode()
     defs = (f'<linearGradient id="fg" x1="0" x2="1"><stop offset="0" stop-color="#000"/><stop offset=".05" stop-color="#fff"/><stop offset=".9" stop-color="#fff"/><stop offset="1" stop-color="#000"/></linearGradient>'
             f'<mask id="fade" maskUnits="userSpaceOnUse" x="50" y="0" width="730" height="{h}"><rect x="50" width="730" height="{h}" fill="url(#fg)"/></mask>'
-            f'<radialGradient id="halo"><stop offset="0" stop-color="{G}" stop-opacity=".42"/><stop offset="1" stop-color="{G}" stop-opacity="0"/></radialGradient>'
-            f'<linearGradient id="scan" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="{G}" stop-opacity="0"/><stop offset="1" stop-color="{G}" stop-opacity=".35"/></linearGradient>')
+            f'<radialGradient id="halo"><stop offset="0" stop-color="{G}" stop-opacity=".42"/><stop offset="1" stop-color="{G}" stop-opacity="0"/></radialGradient>')
     cx = 1015
     b = f'<circle cx="{cx}" cy="215" r="290" fill="url(#halo)"/>'
     for r, d, dash in ((196, 40, "3 12"), (214, 60, "70 26")):
         b += (f'<circle cx="{cx}" cy="212" r="{r}" fill="none" stroke="{G}" stroke-opacity=".45" stroke-width="1.6" stroke-dasharray="{dash}">'
               f'<animateTransform attributeName="transform" type="rotate" from="0 {cx} 212" to="{360 if d == 40 else -360} {cx} 212" dur="{d}s" repeatCount="indefinite"/></circle>')
     b += f'<image href="data:image/webp;base64,{img}" x="{cx-205}" y="30" width="410" height="410"/>'
-    b += (f'<g><rect x="{cx-92}" y="0" width="184" height="26" fill="url(#scan)"/><path d="M{cx-92} 26h184" stroke="{G}" stroke-width="1.5"/>'
-          f'<animateTransform attributeName="transform" type="translate" values="0 38;0 226;0 38" dur="6s" repeatCount="indefinite"/></g>')
-    b += f'<path d="M{cx-92} 82V60h22M{cx+70} 60h22v22M{cx+92} 244v22h-22M{cx-70} 266h-22v-22" fill="none" stroke="{G}" stroke-width="2"/>'
     b += text(56, 92, "> hello, world. I am", 18, MUTED, MONO)
     b += text(54, 156, NAME, 58, INK, SANS, 'font-weight="800" textLength="690" lengthAdjust="spacingAndGlyphs" filter="url(#glow)"')
     # role is shown first, then clears and types itself again, on a loop
