@@ -1,7 +1,7 @@
 <a name="top"></a>
 
 <!-- Banners: python scripts/make_banners.py   (text lives at the top of that file)
-     stats.svg and contrib-heatmap.svg are refreshed daily by .github/workflows/update-profile-art.yml -->
+     stats.svg is refreshed daily by .github/workflows/update-profile-art.yml -->
 
 <div align="center">
   <img src="https://komarev.com/ghpvc/?username=Subhajit7710&label=Profile%20Views&color=c01f30&style=flat" alt="Profile views" />
@@ -57,19 +57,6 @@ I design and ship full-stack systems end to end, from microservices and event-dr
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3>🤟 Ishaara</h3>
-      <p>Real-time Indian Sign Language interpreter platform that connects Deaf signers to a live interpreter. Four Spring Boot microservices behind an API gateway, a Redis matching engine that serves emergencies first, Kafka with Debezium CDC, and 4-party WebRTC calls with live captions in 7 Indian languages.</p>
-      <p>
-        <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" alt="Java" />
-        <img src="https://img.shields.io/badge/Spring%20Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white" alt="Spring Boot" />
-        <img src="https://img.shields.io/badge/Angular-DD0031?style=flat-square&logo=angular&logoColor=white" alt="Angular" />
-        <img src="https://img.shields.io/badge/Kafka-231F20?style=flat-square&logo=apachekafka&logoColor=white" alt="Kafka" />
-        <img src="https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white" alt="Redis" />
-        <img src="https://img.shields.io/badge/WebRTC-333333?style=flat-square&logo=webrtc&logoColor=white" alt="WebRTC" />
-      </p>
-      <p><a href="https://github.com/Subhajit7710/ISHAARA"><b>Code</b></a></p>
-    </td>
-    <td width="50%" valign="top">
       <h3>⚖️ JustAdvisor AI</h3>
       <p>Moot court simulator for Indian law. Two lawyers argue with help from an AI assistant, and a fine-tuned Qwen3-4B judge rules on each issue. It reaches 85.0% verdict accuracy on held-out test debates, against 53.3% for a TF-IDF baseline.</p>
       <p>
@@ -81,10 +68,8 @@ I design and ship full-stack systems end to end, from microservices and event-dr
       </p>
       <p><a href="https://github.com/Subhajit7710/JustAdvisor_AI"><b>Code</b></a></p>
     </td>
-  </tr>
-  <tr>
     <td width="50%" valign="top">
-      <h3>💊 FamilyWellcare</h3>
+      <h3>💊 FamilyCare</h3>
       <p>Shared medication dashboard for families. Express microservices behind an API gateway, scheduled reminders with BullMQ, and live updates on every family member's screen through Socket.IO.</p>
       <p>
         <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React" />
@@ -94,6 +79,20 @@ I design and ship full-stack systems end to end, from microservices and event-dr
         <img src="https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white" alt="Redis" />
       </p>
       <p><a href="https://family-care-frontend.vercel.app/"><b>Live app</b></a> · <a href="https://github.com/Subhajit7710/FamilyCareFrontend"><b>Frontend</b></a> · <a href="https://github.com/Subhajit7710/FamilyCareBackend"><b>Backend</b></a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🌐 Portfolio Website</h3>
+      <p>My personal portfolio site, with projects, skills and a working contact form. React frontend built with Vite, and an Express API backed by SQLite.</p>
+      <p>
+        <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React" />
+        <img src="https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white" alt="Vite" />
+        <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js" />
+        <img src="https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white" alt="Express" />
+        <img src="https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white" alt="SQLite" />
+      </p>
+      <p><a href="https://subhajit-mahapatra-portfolio.onrender.com"><b>Live site</b></a> · <a href="https://github.com/Subhajit7710/subhajit-mahapatra-portfolio"><b>Code</b></a></p>
     </td>
     <td width="50%" valign="top">
       <h3>🛡️ Federated Intrusion Detection</h3>
@@ -107,9 +106,35 @@ I design and ship full-stack systems end to end, from microservices and event-dr
       <p><a href="https://github.com/Subhajit7710/FEDERATED_INTRUSION_DETECTION"><b>Code</b></a></p>
     </td>
   </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🔗 Consent Ledger</h3>
+      <p>Blockchain-based consent ledger that lets hospital patients control who can access their data, why and for how long. A smart contract records each consent, and a fine-tuned Qwen3-1.7B model flags requests for data that is not needed.</p>
+      <p>
+        <img src="https://img.shields.io/badge/Solidity-363636?style=flat-square&logo=solidity&logoColor=white" alt="Solidity" />
+        <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
+        <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI" />
+        <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React" />
+        <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js" />
+        <img src="https://img.shields.io/badge/IPFS-65C2CB?style=flat-square&logo=ipfs&logoColor=white" alt="IPFS" />
+      </p>
+      <p><a href="https://github.com/Subhajit7710/consent-ledger"><b>Code</b></a></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🤟 Ishaara</h3>
+      <p>Real-time Indian Sign Language interpreter platform that connects Deaf signers to a live interpreter. Four Spring Boot microservices behind an API gateway, a Redis matching engine that serves emergencies first, Kafka with Debezium CDC, and 4-party WebRTC calls with live captions in 7 Indian languages.</p>
+      <p>
+        <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" alt="Java" />
+        <img src="https://img.shields.io/badge/Spring%20Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white" alt="Spring Boot" />
+        <img src="https://img.shields.io/badge/Angular-DD0031?style=flat-square&logo=angular&logoColor=white" alt="Angular" />
+        <img src="https://img.shields.io/badge/Kafka-231F20?style=flat-square&logo=apachekafka&logoColor=white" alt="Kafka" />
+        <img src="https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white" alt="Redis" />
+        <img src="https://img.shields.io/badge/WebRTC-333333?style=flat-square&logo=webrtc&logoColor=white" alt="WebRTC" />
+      </p>
+      <p><a href="https://github.com/Subhajit7710/ISHAARA"><b>Code</b></a></p>
+    </td>
+  </tr>
 </table>
-
-**More:** [AI Meeting Summarizer](https://github.com/Subhajit7710/-meeting-summarizer) (Whisper and Gemini) · [Car Lifecycle Backend](https://github.com/Subhajit7710/car-lifecycle-backend) (Spring Boot and MongoDB) · [Portfolio site](https://github.com/Subhajit7710/subhajit-mahapatra-portfolio) (React and Express)
 
 ---
 
@@ -172,12 +197,6 @@ I design and ship full-stack systems end to end, from microservices and event-dr
 
 <div align="center">
   <img src="./assets/stats.svg?v=2" width="100%" alt="GitHub contribution stats, refreshed daily" />
-</div>
-
-## 💻 Spent My Time
-
-<div align="center">
-  <img src="./contrib-heatmap.svg?v=2" width="100%" alt="GitHub contribution graph, refreshed daily" />
 </div>
 
 ---
