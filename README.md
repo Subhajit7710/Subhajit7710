@@ -33,7 +33,6 @@ I design and ship full-stack systems end to end, from microservices and event-dr
 <div align="center">
 <table>
 <tr>
-<td valign="top"><img src="./subhajit-ascii.svg" width="420" alt="ASCII portrait of Subhajit Mahapatra" /></td>
 <td valign="top"><img src="./info-card.svg" width="420" alt="Terminal card with role, education, stack and projects" /></td>
 </tr>
 </table>
