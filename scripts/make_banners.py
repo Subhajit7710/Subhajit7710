@@ -38,7 +38,7 @@ RIGHT = [
     ("DELIVERY", "DEVOPS", ["Docker, Nginx", "AWS EC2 and S3", "CI/CD pipelines"]),
 ]
 
-G, G2, DIM, INK, MUTED = "#3dff7c", "#1f9d50", "#12442a", "#eafff1", "#8fc7a4"
+G, G2, DIM, INK, MUTED = "#ff3b4a", "#c01f30", "#4a1219", "#fff1f1", "#d0a0a4"
 SANS = "Inter,'Segoe UI',Helvetica,Arial,sans-serif"
 MONO = "ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace"
 esc = html.escape
@@ -59,7 +59,7 @@ def shell(w, h, label, body, defs="", seed=1):
     corners = (f'M{m} {m+c}V{m+14}Q{m} {m} {m+14} {m}H{m+c} M{w-m-c} {m}H{w-m-14}Q{w-m} {m} {w-m} {m+14}V{m+c} '
                f'M{w-m} {h-m-c}V{h-m-14}Q{w-m} {h-m} {w-m-14} {h-m}H{w-m-c} M{m+c} {h-m}H{m+14}Q{m} {h-m} {m} {h-m-14}V{h-m-c}')
     return (f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {w} {h}" width="{w}" height="{h}" role="img" aria-label="{esc(label, True)}">'
-            f'<defs><radialGradient id="bg" cx=".62" cy=".4" r=".8"><stop offset="0" stop-color="#0b3a20"/><stop offset=".55" stop-color="#051a0e"/><stop offset="1" stop-color="#020a05"/></radialGradient>'
+            f'<defs><radialGradient id="bg" cx=".62" cy=".4" r=".8"><stop offset="0" stop-color="#3d0a11"/><stop offset=".55" stop-color="#16060a"/><stop offset="1" stop-color="#050203"/></radialGradient>'
             f'<pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="{G}" stroke-opacity=".05"/></pattern>'
             f'<filter id="glow" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>'
             f'<clipPath id="card"><rect width="{w}" height="{h}" rx="18"/></clipPath>{defs}</defs>'
@@ -80,7 +80,7 @@ def chips(items, y, dur, reverse=False):
     one, x = "", 0
     for s in items:
         w = len(s) * 9.1 + 38
-        one += (f'<g transform="translate({x:.1f} 0)"><rect width="{w:.1f}" height="32" rx="16" fill="#06200f" stroke="{G2}"/>'
+        one += (f'<g transform="translate({x:.1f} 0)"><rect width="{w:.1f}" height="32" rx="16" fill="#1f080c" stroke="{G2}"/>'
                 f'<circle cx="16" cy="16" r="3" fill="{G}"/>'
                 + text(26, 21, s, 15, INK, MONO, f'textLength="{len(s)*9.1:.1f}"') + '</g>')
         x += w + 10
@@ -149,7 +149,7 @@ def expertise():
     for side, cards in ((36, LEFT), (w-36-cw, RIGHT)):
         for i, (layer, title, bl) in enumerate(cards):
             y = top + i * (ch + gap)
-            b += (f'<rect x="{side}" y="{y}" width="{cw}" height="{ch}" rx="10" fill="#07220f" fill-opacity=".85" stroke="{G2}"/>'
+            b += (f'<rect x="{side}" y="{y}" width="{cw}" height="{ch}" rx="10" fill="#17080b" fill-opacity=".85" stroke="{G2}"/>'
                   f'<path d="M{side+16} {y}H{side+cw-16}" stroke="{G}" stroke-width="3"/>')
             b += text(side+18, y+26, layer, 11, MUTED, MONO, 'letter-spacing="1.5"')
             b += text(side+18, y+50, title, 20, INK, SANS, 'font-weight="800"')
@@ -166,10 +166,10 @@ def expertise():
             wires += (f'<path d="{path}" fill="none" stroke="{G2}" stroke-dasharray="5 5"/><circle r="3.500" fill="#fff"><animateMotion path="{path}" dur="{2.6+i*.4}s" repeatCount="indefinite"/></circle>')
     b += wires
     # centre: request flowing through a microservice system
-    b += f'<rect x="412" y="160" width="456" height="494" rx="16" fill="#03140a" fill-opacity=".7" stroke="{G2}" stroke-dasharray="2 7"/>'
+    b += f'<rect x="412" y="160" width="456" height="494" rx="16" fill="#0b0406" fill-opacity=".7" stroke="{G2}" stroke-dasharray="2 7"/>'
 
     def box(x, y, bw, bh, s, hot=False, size=14):
-        return (f'<rect x="{x}" y="{y}" width="{bw}" height="{bh}" rx="8" fill="{"#0f5a2e" if hot else "#07220f"}" stroke="{G}" stroke-width="1.500"/>'
+        return (f'<rect x="{x}" y="{y}" width="{bw}" height="{bh}" rx="8" fill="{"#7a1420" if hot else "#17080b"}" stroke="{G}" stroke-width="1.500"/>'
                 + text(x+bw/2, y+bh/2+5, s, size, INK, MONO, 'text-anchor="middle"'))
     paths = ["M540 226V268", "M740 226V268"]
     sx = [488, 589, 691, 792]
@@ -186,8 +186,8 @@ def expertise():
         b += box(x-45, 358, 90, 42, s)
     b += box(443, 446, 394, 42, "EVENT BUS", True, 16)
     for x, s in zip(dx, ["SQL", "NOSQL", "CACHE"]):
-        b += (f'<path d="M{x-46} 554v48c0 6 20.600 11 46 11s46-5 46-11v-48" fill="#07220f" stroke="{G}" stroke-width="1.500"/>'
-              f'<ellipse cx="{x}" cy="554" rx="46" ry="11" fill="#0f5a2e" stroke="{G}" stroke-width="1.500"/>' + text(x, 592, s, 14, INK, MONO, 'text-anchor="middle"'))
+        b += (f'<path d="M{x-46} 554v48c0 6 20.600 11 46 11s46-5 46-11v-48" fill="#17080b" stroke="{G}" stroke-width="1.500"/>'
+              f'<ellipse cx="{x}" cy="554" rx="46" ry="11" fill="#7a1420" stroke="{G}" stroke-width="1.500"/>' + text(x, 592, s, 14, INK, MONO, 'text-anchor="middle"'))
     b += text(640, 639, "REQUEST  >  SERVICE  >  EVENT  >  STORE", 12, MUTED, MONO, 'text-anchor="middle"')
     save("expertise.svg", shell(w, h, "Software development: frontend, backend, databases, system design, AI and DevOps", b, seed=8))
 
@@ -216,11 +216,11 @@ def stats():
     tw = (w - 88 - 3*20) / 4
     for i, (k, v, sub) in enumerate(tiles):
         x = 44 + i*(tw+20)
-        b += f'<rect x="{x}" y="122" width="{tw}" height="138" rx="12" fill="#07220f" fill-opacity=".85" stroke="{G2}"/><path d="M{x+16} 122h{tw-32}" stroke="{G}" stroke-width="3"/>'
+        b += f'<rect x="{x}" y="122" width="{tw}" height="138" rx="12" fill="#17080b" fill-opacity=".85" stroke="{G2}"/><path d="M{x+16} 122h{tw-32}" stroke="{G}" stroke-width="3"/>'
         b += text(x+20, 154, k, 16, MUTED) + text(x+20, 206, str(v), 42, G, SANS, 'font-weight="800"') + text(x+20, 238, sub, 15)
 
     def bars(x0, bw, title, data):
-        s = f'<rect x="{x0}" y="284" width="{bw}" height="236" rx="12" fill="#07220f" fill-opacity=".85" stroke="{G2}"/>' + text(x0+20, 316, title, 18, INK, SANS, 'font-weight="700"')
+        s = f'<rect x="{x0}" y="284" width="{bw}" height="236" rx="12" fill="#17080b" fill-opacity=".85" stroke="{G2}"/>' + text(x0+20, 316, title, 18, INK, SANS, 'font-weight="700"')
         mx = max([v for _, v in data] + [1])
         step = (bw-40)/len(data)
         for i, (lab, v) in enumerate(data):
@@ -251,7 +251,7 @@ def footer():
     b = ""
     for y, a, k, o, d in ((46, 16, 0, .3, 16), (62, 14, 2, .5, 11), (80, 10, 4, 1, 8)):
         b += (f'<path d="{wave(y, a, k)}" fill="url(#f)" opacity="{o}"><animateTransform attributeName="transform" type="translate" from="0 0" to="-1280 0" dur="{d}s" repeatCount="indefinite"/></path>')
-    save("footer.svg", f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {w} {h}" width="{w}" height="{h}" role="img" aria-label="Wave footer"><defs><linearGradient id="f" x1="0" x2="1"><stop offset="0" stop-color="#0b3a20"/><stop offset=".5" stop-color="{G2}"/><stop offset="1" stop-color="#0b3a20"/></linearGradient></defs>{b}</svg>')
+    save("footer.svg", f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {w} {h}" width="{w}" height="{h}" role="img" aria-label="Wave footer"><defs><linearGradient id="f" x1="0" x2="1"><stop offset="0" stop-color="#3d0a11"/><stop offset=".5" stop-color="{G2}"/><stop offset="1" stop-color="#3d0a11"/></linearGradient></defs>{b}</svg>')
 
 
 ALL = {"hero": hero, "expertise": expertise, "stats": stats, "footer": footer}

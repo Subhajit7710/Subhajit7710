@@ -24,7 +24,7 @@ OUT = sys.argv[2] if len(sys.argv) > 2 else os.path.join(HERE, "..", "contrib-he
 STATIC = bool(os.environ.get("STATIC"))
 USER = "subhajit"
 
-PALETTE = ["#161b22", "#0e4429", "#006d32", "#26a641", "#39d353"]   # level 0..4
+PALETTE = ["#161b22", "#4a1018", "#86182a", "#c92a3a", "#ff4d5a"]   # level 0..4
 
 CELL, GAP = 12, 3
 STEP = CELL + GAP
@@ -38,7 +38,7 @@ BG, BG2 = "#0a0e14", "#0d1420"
 FRAME = "#30363d"
 MUTED = "#7d8590"
 INK = "#e6edf3"
-GREEN = "#39d353"
+GREEN = "#ff4d5a"
 CYAN = "#22d3ee"
 GOLD = "#f2cc60"
 

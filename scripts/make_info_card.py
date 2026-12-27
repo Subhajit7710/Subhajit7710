@@ -63,7 +63,7 @@ FRAME = "#30363d"
 MUTED = "#7d8590"
 INK = "#e6edf3"
 KEY = "#22d3ee"                       # cyan keys, like neofetch
-GREEN = "#39d353"
+GREEN = "#ff4d5a"
 GOLD = "#f2cc60"
 PINK = "#ff7b72"
 
