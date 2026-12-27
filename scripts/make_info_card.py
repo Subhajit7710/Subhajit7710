@@ -43,7 +43,7 @@ ROWS = [
 
 # (name, one-liner)
 PROJECTS = [
-    ("JustAdvisor AI", "Mistral-7B + LoRA as an AI judge"),
+    ("JustAdvisor AI", "Qwen3-4B + LoRA as an AI judge"),
     ("FamilyWellcare", "microservices · BullMQ · Socket.IO"),
     ("Meeting Summarizer", "Whisper + Gemini meeting notes"),
     ("Car Lifecycle", "Java backend for car lifecycle mgmt"),
