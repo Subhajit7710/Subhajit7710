@@ -40,9 +40,21 @@ jobs:
       - name: Render animated contribution heatmap
         run: python scripts/render_heatmap_svg.py
 
+      - name: Cut out photo (only when source-cutout.webp is missing)
+        run: |
+          if [ ! -f source-cutout.webp ]; then
+            pip install opencv-python-headless pillow numpy
+            python scripts/make_cutout.py
+          fi
+
+      - name: Render banners and info card
+        run: |
+          python scripts/make_banners.py
+          python scripts/make_info_card.py
+
       - name: Commit refreshed art
         uses: stefanzweifel/git-auto-commit-action@v5
         with:
           # [skip ci] stops this bot commit from re-triggering the push event
           commit_message: "chore: refresh contribution heatmap [skip ci]"
-          file_pattern: "data/contributions.json contrib-heatmap.svg"
+          file_pattern: "data/contributions.json contrib-heatmap.svg info-card.svg source-cutout.webp assets/*.svg"
